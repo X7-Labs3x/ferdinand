@@ -1,6 +1,6 @@
 # Recording Academy member portal
 
-![proof](img/proof.svg)
+![proof](img/proof.svg?v=2)
 
 Their member portal takes a member's Academy ID as proof that the member is
 the member. The ID is not a secret. Members post it on LinkedIn because the
