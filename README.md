@@ -90,6 +90,9 @@ curl -s https://credits.recordingacademy.com/api/history/102 | jq '.[0]'
 102 is the 69th GRAMMY Awards. 100 categories and 526 rows with the full credit
 line for every nominee. Every show back to 1958 is served the same way.
 
+The exact response is saved in `data/history_102.json` if you'd rather read it
+than run it. 331 KB, taken 2026-12-11.
+
 `isWinner` is false on all 526 rows right now because the votes have not been
 counted. When they are counted this endpoint will know before the broadcast
 does. I've been polling it hourly.
