@@ -106,6 +106,32 @@ in the browser from a price table the same API hands out for free. Whether the
 server rechecks that number I did not test, because testing it means writing a
 row into their production database.
 
+## Registration without limits
+
+`grammyscreening.recordingacademy.com` is the portal members use to watch the
+nominated work during voting. Its register form is open to anyone.
+
+Three accounts created from a script, addresses that do not exist, no
+verification step, no challenge, no throttle:
+
+```
+ratecheck-1797022009-0@example.com   created   0.90s
+ratecheck-1797022014-1@example.com   created   4.86s
+ratecheck-1797022022-2@example.com   created   3.66s
+```
+
+The log is in `evidence/screening_probe.jsonl`. The tool is
+`tools/screening_probe.py` and it caps itself at 20.
+
+The accounts authenticate and land on `/Account/NoAccess`, so registration
+alone gets you nothing except a seat in their user table. Password reset is
+also unfiltered: `/Account/ForgotPassword` answers "check your email" for an
+address that does not exist, so the portal will send mail from the Academy's
+domain to whoever asks.
+
+I created three accounts and stopped. Creating three thousand would prove the
+same thing and make the story about me instead of the portal.
+
 ## What I did not do
 
 No vote was cast. No password was changed outside accounts used for this
