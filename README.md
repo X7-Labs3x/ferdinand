@@ -4,6 +4,8 @@
 
 # Recording Academy member portal
 
+![proof](img/proof.svg)
+
 A member's Academy ID is public. They put it on LinkedIn because the Academy
 asks them to. Type that ID into the member portal's set-password flow along
 with a new password and the password is now that. There is no token in this
